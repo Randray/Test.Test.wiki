@@ -8,7 +8,7 @@ tv:NarsuMan
 
 
 
-## Petcapsule-palvelun/ohjelmiston vaatimusmäärittely
+## Petcapsule-palvelun vaatimusmäärittely
 
 Dokumentin versionumero 1.0
 
