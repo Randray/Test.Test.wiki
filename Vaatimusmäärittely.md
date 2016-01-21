@@ -65,7 +65,7 @@ Sisällysluettelo ?
 
 ### Sidosryhmät (Stakeholders)
 
-![](https://www.lucidchart.com/publicSegments/view/92e83c5d-0cc9-48d1-a3c8-b8664e503dc5/image.jpeg)
+![](https://www.lucidchart.com/publicSegments/view/2953ca3a-fa9e-4cf4-a021-f2f0bf6d331c/image.jpeg)
 
 Sidosryhmät (esimerkkejä)
 
