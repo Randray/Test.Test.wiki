@@ -92,10 +92,14 @@ Esimerkkejä! korvatkaa
 
 Voi olla toisaalta järkevää luoda oma sivu jokaiselle asiakasprofiileille..
 
-  * [Linkki asiakasprofiiliin 1](https://github.com/JAMK-IT/TT0S0100-software-desing-and-testing/blob/master/asiakasprofiilien_esimerkit.md)
-  * [Linkki asiakasprofiiliin 2](https://github.com/JAMK-IT/TT0S0100-software-desing-and-testing/blob/master/asiakasprofiilien_esimerkit.md)
-  * [Linkki asiakasprofiiliin 3](https://github.com/JAMK-IT/TT0S0100-software-desing-and-testing/blob/master/asiakasprofiilien_esimerkit.md)
-
+*[Asiakasp1](Profiili1)
+*[Asiakasp2](Profiili2)
+*[Asiakasp3](Profiili3)
+*[Asiakasp4](Profiili4)
+*[Asiakasp5](Profiili5)
+*[Asiakasp6](Profiili6)
+*[Asiakasp7](Profiili7)
+*[Asiakasp8](Profiili8)
 
 ## Sidosryhmäkartta (Stakeholder map)
 
