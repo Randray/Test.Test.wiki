@@ -1,4 +1,4 @@
-Welcome to the Test.Test wiki!
+# Welcome to the Test.Test wiki!
 
 [Here to stuff](Stuff)
 [Here to Things](Things)
